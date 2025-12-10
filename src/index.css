@@ -121,4 +121,44 @@
   body {
     @apply bg-background text-foreground;
   }
+  :root {
+    --font-sans: 'Rajdhani', sans-serif; /* If you want it as default */
+  }
+  body {
+    font-family: 'Rajdhani', sans-serif;
+  }
+}
+
+@keyframes roulette-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-roulette-spin {
+  animation: roulette-spin 30s linear infinite;
+}
+
+@keyframes wheel-slow-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.roulette-rotate {
+  transform-origin: center;
+  animation: wheel-slow-spin 65s linear infinite;
+  overflow: visible;
+}
+
+.animate-lightning {
+  animation: lightning 0.35s ease-in-out;
+}
+
+@keyframes lightning {
+  0%   { box-shadow: 0 0 0px white; }
+  50%  { box-shadow: 0 0 18px white; }
+  100% { box-shadow: 0 0 0px white; }
 }
